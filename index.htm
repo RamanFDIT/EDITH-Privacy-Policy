@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - EDITH</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+            background-color: #f9f9f9;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 2rem 3rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        h1 {
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        h2 {
+            margin-top: 2rem;
+        }
+        p, li {
+            font-size: 1rem;
+            color: #555;
+        }
+        a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        .footer {
+            margin-top: 3rem;
+            padding-top: 1rem;
+            border-top: 1px solid #ecf0f1;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Privacy Policy for EDITH</h1>
+        <p><strong>Effective Date:</strong> <span id="date"></span></p>
+
+        <p>This Privacy Policy outlines the data handling practices for <strong>EDITH (Even Dead I'm The Hero)</strong>, a local AI assistant and capstone project developed by Ramandeep Singh. This application is designed to integrate with developer tools such as Jira, GitHub, and Figma to enhance productivity.</p>
+
+        <h2>1. No Data Collection or Usage</h2>
+        <p>We respect your privacy. <strong>Absolutely none of your personal data, project data, API keys, or usage metrics are collected, stored remotely, or monitored by the developer.</strong> All integrations (including Jira, GitHub, and Figma) operate entirely locally on your machine. Your authentication tokens and environment variables (such as those stored in your local <code>.env</code> or <code>.edith.env</code> files) never leave your device.</p>
+
+        <h2>2. No AI Model Training</h2>
+        <p>Any data processed by EDITH, including your Jira issues, repository details, or chat history, is strictly used to provide immediate responses within your local application instance. <strong>Your data is never used to train, fine-tune, or improve any AI models.</strong></p>
+
+        <h2>3. Open Source Nature</h2>
+        <p>EDITH is a fully transparent, open-source project. You are encouraged to review the application's source code to verify our data handling practices and security measures independently. You can access the official repository here:</p>
+        <p><a href="https://github.com/ramanfdit/edith" target="_blank" rel="noopener noreferrer">https://github.com/ramanfdit/edith</a></p>
+
+        <h2>4. Intent and Safety</h2>
+        <p>This application was developed as an educational capstone project to assist developers with their daily workflows. It is strictly built for productivity and system control. <strong>This project is not made to cause any harm, execute malicious activity, or compromise system security.</strong> Users are responsible for the commands they choose to execute via the application's terminal operations and system control features.</p>
+
+        <h2>5. Third-Party Services</h2>
+        <p>While EDITH itself does not collect data, it acts as a bridge to third-party APIs (e.g., Atlassian/Jira, GitHub, Figma, Google Gemini, OpenAI, ElevenLabs). When utilizing these integrations, your data is subject to the respective privacy policies of those service providers. We recommend reviewing their policies to understand how they handle the requests made from your local machine.</p>
+
+        <h2>6. Changes to This Policy</h2>
+        <p>As this is an open-source project, this privacy policy may be updated alongside major repository releases. Any changes will be reflected in the source code repository.</p>
+
+        <div class="footer">
+            <p>Developed by Ramandeep Singh &copy; 2026</p>
+            <p>Released under the ISC License.</p>
+        </div>
+    </div>
+
+    <script>
+        // Automatically set the current date
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', options);
+    </script>
+</body>
+</html>
